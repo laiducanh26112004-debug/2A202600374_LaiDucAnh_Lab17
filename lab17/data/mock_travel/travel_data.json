@@ -1,0 +1,54 @@
+﻿{
+  "airports": [
+    {"code": "SGN", "city": "Ho Chi Minh City", "country": "Vietnam", "utc_offset": "+07:00"},
+    {"code": "HAN", "city": "Hanoi", "country": "Vietnam", "utc_offset": "+07:00"},
+    {"code": "DAD", "city": "Da Nang", "country": "Vietnam", "utc_offset": "+07:00"},
+    {"code": "BKK", "city": "Bangkok", "country": "Thailand", "utc_offset": "+07:00"},
+    {"code": "SIN", "city": "Singapore", "country": "Singapore", "utc_offset": "+08:00"},
+    {"code": "NRT", "city": "Tokyo", "country": "Japan", "utc_offset": "+09:00"}
+  ],
+  "flights": [
+    {"flight_number": "VV101", "airline": "Vin Air", "origin": "SGN", "destination": "HAN", "date": "2026-04-25", "departure_local": "06:30", "arrival_local": "08:40", "duration_minutes": 130, "status": "on_time", "cabin": "economy", "price_usd": 82},
+    {"flight_number": "VV103", "airline": "Vin Air", "origin": "SGN", "destination": "HAN", "date": "2026-04-25", "departure_local": "12:15", "arrival_local": "14:25", "duration_minutes": 130, "status": "delayed_20m", "cabin": "economy", "price_usd": 91},
+    {"flight_number": "VV105", "airline": "Vin Air", "origin": "SGN", "destination": "HAN", "date": "2026-04-25", "departure_local": "18:50", "arrival_local": "21:00", "duration_minutes": 130, "status": "on_time", "cabin": "flex", "price_usd": 118},
+    {"flight_number": "VV221", "airline": "Vin Air", "origin": "HAN", "destination": "DAD", "date": "2026-04-25", "departure_local": "09:10", "arrival_local": "10:35", "duration_minutes": 85, "status": "on_time", "cabin": "economy", "price_usd": 54},
+    {"flight_number": "VV223", "airline": "Vin Air", "origin": "HAN", "destination": "DAD", "date": "2026-04-26", "departure_local": "17:45", "arrival_local": "19:10", "duration_minutes": 85, "status": "on_time", "cabin": "economy", "price_usd": 57},
+    {"flight_number": "VV331", "airline": "Vin Air", "origin": "SGN", "destination": "DAD", "date": "2026-04-25", "departure_local": "07:20", "arrival_local": "08:50", "duration_minutes": 90, "status": "on_time", "cabin": "economy", "price_usd": 49},
+    {"flight_number": "VV333", "airline": "Vin Air", "origin": "SGN", "destination": "DAD", "date": "2026-04-26", "departure_local": "16:00", "arrival_local": "17:30", "duration_minutes": 90, "status": "on_time", "cabin": "economy", "price_usd": 52},
+    {"flight_number": "VV401", "airline": "Vin Air", "origin": "SGN", "destination": "BKK", "date": "2026-04-25", "departure_local": "08:45", "arrival_local": "10:20", "duration_minutes": 95, "status": "on_time", "cabin": "economy", "price_usd": 97},
+    {"flight_number": "VV403", "airline": "Vin Air", "origin": "SGN", "destination": "BKK", "date": "2026-04-26", "departure_local": "19:30", "arrival_local": "21:05", "duration_minutes": 95, "status": "on_time", "cabin": "flex", "price_usd": 121},
+    {"flight_number": "VV421", "airline": "Vin Air", "origin": "HAN", "destination": "BKK", "date": "2026-04-25", "departure_local": "14:05", "arrival_local": "15:55", "duration_minutes": 110, "status": "on_time", "cabin": "economy", "price_usd": 109},
+    {"flight_number": "VV501", "airline": "Vin Air", "origin": "SGN", "destination": "SIN", "date": "2026-04-25", "departure_local": "09:25", "arrival_local": "12:20", "duration_minutes": 115, "status": "on_time", "cabin": "economy", "price_usd": 112},
+    {"flight_number": "VV503", "airline": "Vin Air", "origin": "SGN", "destination": "SIN", "date": "2026-04-26", "departure_local": "20:10", "arrival_local": "23:05", "duration_minutes": 115, "status": "on_time", "cabin": "flex", "price_usd": 135},
+    {"flight_number": "VV601", "airline": "Vin Air", "origin": "HAN", "destination": "NRT", "date": "2026-04-25", "departure_local": "00:30", "arrival_local": "07:35", "duration_minutes": 305, "status": "on_time", "cabin": "economy", "price_usd": 286},
+    {"flight_number": "VV603", "airline": "Vin Air", "origin": "SGN", "destination": "NRT", "date": "2026-04-26", "departure_local": "23:15", "arrival_local": "07:10", "duration_minutes": 355, "status": "on_time", "cabin": "economy", "price_usd": 318}
+  ],
+  "weather": [
+    {"airport": "SGN", "date": "2026-04-25", "condition": "thunderstorms", "temperature_c": 31, "wind_kph": 24, "visibility_km": 6},
+    {"airport": "HAN", "date": "2026-04-25", "condition": "cloudy", "temperature_c": 27, "wind_kph": 14, "visibility_km": 9},
+    {"airport": "DAD", "date": "2026-04-25", "condition": "light_rain", "temperature_c": 29, "wind_kph": 18, "visibility_km": 8},
+    {"airport": "BKK", "date": "2026-04-25", "condition": "hot_haze", "temperature_c": 34, "wind_kph": 12, "visibility_km": 7},
+    {"airport": "SIN", "date": "2026-04-25", "condition": "showers", "temperature_c": 30, "wind_kph": 20, "visibility_km": 8},
+    {"airport": "NRT", "date": "2026-04-25", "condition": "clear", "temperature_c": 19, "wind_kph": 11, "visibility_km": 10},
+    {"airport": "SGN", "date": "2026-04-26", "condition": "showers", "temperature_c": 30, "wind_kph": 19, "visibility_km": 8},
+    {"airport": "HAN", "date": "2026-04-26", "condition": "sunny", "temperature_c": 29, "wind_kph": 10, "visibility_km": 10},
+    {"airport": "DAD", "date": "2026-04-26", "condition": "sunny", "temperature_c": 31, "wind_kph": 13, "visibility_km": 10},
+    {"airport": "BKK", "date": "2026-04-26", "condition": "thunderstorms", "temperature_c": 33, "wind_kph": 26, "visibility_km": 5},
+    {"airport": "SIN", "date": "2026-04-26", "condition": "humid_clouds", "temperature_c": 31, "wind_kph": 16, "visibility_km": 9},
+    {"airport": "NRT", "date": "2026-04-26", "condition": "light_rain", "temperature_c": 17, "wind_kph": 15, "visibility_km": 8}
+  ],
+  "fare_snapshots": [
+    {"origin": "SGN", "destination": "HAN", "date": "2026-04-25", "lowest_usd": 82, "average_usd": 97, "highest_usd": 118},
+    {"origin": "HAN", "destination": "DAD", "date": "2026-04-25", "lowest_usd": 54, "average_usd": 54, "highest_usd": 54},
+    {"origin": "HAN", "destination": "DAD", "date": "2026-04-26", "lowest_usd": 57, "average_usd": 57, "highest_usd": 57},
+    {"origin": "SGN", "destination": "DAD", "date": "2026-04-25", "lowest_usd": 49, "average_usd": 49, "highest_usd": 49},
+    {"origin": "SGN", "destination": "DAD", "date": "2026-04-26", "lowest_usd": 52, "average_usd": 52, "highest_usd": 52},
+    {"origin": "SGN", "destination": "BKK", "date": "2026-04-25", "lowest_usd": 97, "average_usd": 97, "highest_usd": 97},
+    {"origin": "SGN", "destination": "BKK", "date": "2026-04-26", "lowest_usd": 121, "average_usd": 121, "highest_usd": 121},
+    {"origin": "HAN", "destination": "BKK", "date": "2026-04-25", "lowest_usd": 109, "average_usd": 109, "highest_usd": 109},
+    {"origin": "SGN", "destination": "SIN", "date": "2026-04-25", "lowest_usd": 112, "average_usd": 112, "highest_usd": 112},
+    {"origin": "SGN", "destination": "SIN", "date": "2026-04-26", "lowest_usd": 135, "average_usd": 135, "highest_usd": 135},
+    {"origin": "HAN", "destination": "NRT", "date": "2026-04-25", "lowest_usd": 286, "average_usd": 286, "highest_usd": 286},
+    {"origin": "SGN", "destination": "NRT", "date": "2026-04-26", "lowest_usd": 318, "average_usd": 318, "highest_usd": 318}
+  ]
+}
